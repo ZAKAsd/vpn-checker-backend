@@ -118,13 +118,6 @@
     "country": "RU",
     "host": "plcdn-a1.msemse.ru"
   },
-  "vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?encryption=none&security=reality&sni=plcdn-a1.msemse.ru&fp=random&flow=xtls-rprx-vision&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07": {
-    "alive": true,
-    "latency": 584,
-    "time": 1798745120.1615467,
-    "country": "RU",
-    "host": "plcdn-a1.msemse.ru"
-  },
   "trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?security=tls&insecure=1&allowInsecure=1&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp": {
     "alive": true,
     "latency": 4445,
@@ -139,26 +132,12 @@
     "country": "RU",
     "host": "plcdn-a1.msemse.ru"
   },
-  "vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:8444?security=tls&sni=ru-366-72e2.tunel-to-russia.site&alpn=h2%2Chttp%2F1.1&fp=firefox&type=xhttp&host=ru-366-72e2.tunel-to-russia.site&path=%2Fxh&mode=auto&encryption=none": {
-    "alive": true,
-    "latency": 307,
-    "time": 1798745120.1616268,
-    "country": "IT",
-    "host": "185.126.66.103"
-  },
   "vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:8444?type=xhttp&security=tls&path=/xh&sni=ru-366-72e2.tunel-to-russia.site&fp=firefox": {
     "alive": true,
     "latency": 353,
     "time": 1798840544.464965,
     "country": "IT",
     "host": "185.126.66.103"
-  },
-  "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=chrome": {
-    "alive": true,
-    "latency": 1037,
-    "time": 1798745120.64574,
-    "country": "IT",
-    "host": "185.86.147.85"
   },
   "vless://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?encryption=none&security=tls&sni=d23br0fn2cyr09.cloudfront.net&type=httpupgrade": {
     "alive": true,
@@ -614,5 +593,152 @@
     "time": 1798902074.4510562,
     "country": "DE",
     "host": "api24-normal-alisg.tiktokv.com"
+  },
+  "vless://nasnet@nasnet-1854113209-direct.sedmojtaba.com:443?type=xhttp&mode=auto&path=%2Fnasnet%2Freality%2Fdirect%2F1&security=reality&fp=chrome&pbk=CKY9L7HKynqxpnAXnxaHStrRTx5xOidMEQh0_hQALAM&sid=0443&sni=origin-www.amazon.com&spx=%2F": {
+    "alive": true,
+    "latency": 394,
+    "time": 1798921648.6737237,
+    "country": "SE",
+    "host": "nasnet-1854113209-direct.sedmojtaba.com"
+  },
+  "vless://485db757-c0bb-4863-b865-cfa5f56ef3f7@185.86.145.50:22449?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=none&type=tcp&sni=eu99.cdn77.icu&sid=1ed136481e0ede74&fp=android": {
+    "alive": true,
+    "latency": 1209,
+    "time": 1798921649.5036592,
+    "country": "SE",
+    "host": "185.86.145.50"
+  },
+  "vless://485db757-c0bb-4863-b865-cfa5f56ef3f7@185.86.145.50:22449?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=none&type=tcp&sni=eu99.cdn77.icu&sid=1ed136481e0ede74&fp=chrome": {
+    "alive": true,
+    "latency": 1246,
+    "time": 1798921649.541308,
+    "country": "SE",
+    "host": "185.86.145.50"
+  },
+  "vless://485db757-c0bb-4863-b865-cfa5f56ef3f7@185.86.145.50:22449?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=none&type=tcp&sni=eu99.cdn77.icu&sid=1ed136481e0ede74&fp=firefox": {
+    "alive": true,
+    "latency": 1258,
+    "time": 1798921649.5554814,
+    "country": "SE",
+    "host": "185.86.145.50"
+  },
+  "vless://485db757-c0bb-4863-b865-cfa5f56ef3f7@185.86.145.50:22449?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=none&type=tcp&sni=eu99.cdn77.icu&sid=1ed136481e0ede74&fp=qq": {
+    "alive": true,
+    "latency": 1222,
+    "time": 1798921649.5555103,
+    "country": "SE",
+    "host": "185.86.145.50"
+  },
+  "vless://485db757-c0bb-4863-b865-cfa5f56ef3f7@185.86.145.50:22449?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=none&type=tcp&sni=eu99.cdn77.icu&sid=1ed136481e0ede74&fp=safari": {
+    "alive": true,
+    "latency": 1246,
+    "time": 1798921649.5555205,
+    "country": "SE",
+    "host": "185.86.145.50"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=chrome": {
+    "alive": true,
+    "latency": 289,
+    "time": 1798921649.555529,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=edge": {
+    "alive": true,
+    "latency": 296,
+    "time": 1798921649.5555363,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=ios": {
+    "alive": true,
+    "latency": 276,
+    "time": 1798921649.5555427,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=qq": {
+    "alive": true,
+    "latency": 288,
+    "time": 1798921649.555556,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=safari": {
+    "alive": true,
+    "latency": 301,
+    "time": 1798921649.5555625,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=chrome": {
+    "alive": true,
+    "latency": 268,
+    "time": 1798921649.5555694,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=edge": {
+    "alive": true,
+    "latency": 331,
+    "time": 1798921649.555576,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=qq": {
+    "alive": true,
+    "latency": 281,
+    "time": 1798921649.5555825,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=safari": {
+    "alive": true,
+    "latency": 273,
+    "time": 1798921649.5555892,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?security=tls&sni=d2e2ce77.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=firefox": {
+    "alive": true,
+    "latency": 302,
+    "time": 1798921649.555595,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://d2e2ce77-63da-4c1c-8dac-c119e8f89982@66.90.91.165:443?type=xhttp&security=tls&sni=d2e2ce77.ferrin.uk&mode=auto&fp=firefox": {
+    "alive": true,
+    "latency": 297,
+    "time": 1798921649.5556011,
+    "country": "SE",
+    "host": "66.90.91.165"
+  },
+  "vless://485db757-c0bb-4863-b865-cfa5f56ef3f7@185.86.145.50:22449?encryption=none&fp=chrome&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&security=reality&sid=1ed136481e0ede74&sni=eu99.cdn77.icu&type=raw": {
+    "alive": true,
+    "latency": 1242,
+    "time": 1798921649.564913,
+    "country": "SE",
+    "host": "185.86.145.50"
+  },
+  "vless://485db757-c0bb-4863-b865-cfa5f56ef3f7@185.86.145.50:22449?encryption=none&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&security=reality&sid=1ed136481e0ede74&sni=eu99.cdn77.icu&type=raw": {
+    "alive": true,
+    "latency": 1250,
+    "time": 1798921649.57485,
+    "country": "SE",
+    "host": "185.86.145.50"
+  },
+  "vless://485db757-c0bb-4863-b865-cfa5f56ef3f7@185.86.145.50:22449?encryption=none&fp=qq&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&security=reality&sid=1ed136481e0ede74&sni=eu99.cdn77.icu&type=raw": {
+    "alive": true,
+    "latency": 1816,
+    "time": 1798921650.1437788,
+    "country": "SE",
+    "host": "185.86.145.50"
+  },
+  "vless://485db757-c0bb-4863-b865-cfa5f56ef3f7@185.86.145.50:22449?encryption=none&fp=safari&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&security=reality&sid=1ed136481e0ede74&sni=eu99.cdn77.icu&type=raw": {
+    "alive": true,
+    "latency": 1219,
+    "time": 1798921650.1438107,
+    "country": "SE",
+    "host": "185.86.145.50"
   }
 }
